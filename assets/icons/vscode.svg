@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" role="img" aria-label="VS Code">
-  <rect x="0.5" y="0.5" width="47" height="47" rx="10" fill="#161B22" stroke="#30363D"/>
-  <g transform="translate(12, 12)">
-    <path fill="#007ACC" d="M17.55 1.2L8.4 9.55L3.35 5.75L1.2 6.85V17.15L3.35 18.25L8.4 14.45L17.55 22.8L22.8 20.3V3.7L17.55 1.2ZM17.55 16.75L11.4 12L17.55 7.25V16.75Z"/>
-  </g>
-</svg>
