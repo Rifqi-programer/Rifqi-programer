@@ -25,7 +25,7 @@ Right now, I am focused on strengthening my backend fundamentals, writing clean 
 
 <br />
 
-<h3 align="center">↗ Connect</h3>
+<h3 align="center">❖ Connect</h3>
 
 <div align="center">
   <a href="https://rifqi-dev.vercel.app/">
