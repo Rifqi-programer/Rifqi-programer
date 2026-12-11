@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" role="img" aria-label="Laravel">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#191E28"/>
+      <stop offset="100%" stop-color="#0F131A"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="0" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B4452"/>
+      <stop offset="100%" stop-color="#21262D"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="47" height="47" rx="11" fill="url(#bg)" stroke="url(#border)" stroke-width="1"/>
+  <line x1="11" y1="1.25" x2="37" y2="1.25" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="0.75"/>
+  <g transform="translate(12, 12)" stroke="#FF2D20" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M2 5L6 2.6L10 5V13.8L15.4 10.7V6L19.4 3.7L22.5 5.5V10.6L18.5 12.9V18L10 22.8L2 18.2V5Z"/>
+    <path d="M2 5L6 7.3L10 5M6 7.3V16L10 18.3M10 13.8L15.4 16.9L18.5 15.1M15.4 6L19.1 8.1L22.5 5.5M19.1 8.1V12.9M10 18.3V22.8M10 18.3L15.4 15.2"/>
+  </g>
+</svg>
