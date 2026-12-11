@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" role="img" aria-label="Kotlin">
+  <rect x="0.5" y="0.5" width="47" height="47" rx="10" fill="#161B22" stroke="#30363D"/>
+  <g transform="translate(12, 12)">
+    <path fill="#7F52FF" d="M24 24H0V0h24L12 12Z"/>
+    <path fill="#C757BC" d="M0 0h12L0 12.6V0Z"/>
+  </g>
+</svg>

@@ -27,33 +27,43 @@ Right now, I am focused on strengthening my backend fundamentals, writing clean 
 
 <h3 align="center">❖ Connect</h3>
 
-<div align="center">
-  <a href="https://rifqi-dev.vercel.app/">
-    <img src="./assets/icon-portfolio.svg" alt="Portfolio" width="42" height="42" />
-  </a>
+<p align="center">
+  <a href="https://rifqi-dev.vercel.app/"><img src="./assets/icons/web.svg" alt="Portfolio" title="Portfolio" width="44" height="44" /></a>
   &nbsp;
-  <a href="https://github.com/Rifqi-programer">
-    <img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" width="42" height="42" />
-  </a>
+  <a href="https://github.com/Rifqi-programer"><img src="./assets/icons/github.svg" alt="GitHub" title="GitHub" width="44" height="44" /></a>
   &nbsp;
-  <a href="https://instagram.com/im.rifqii">
-    <img src="https://skillicons.dev/icons?i=instagram&theme=dark" alt="Instagram" width="42" height="42" />
-  </a>
+  <a href="https://instagram.com/im.rifqii"><img src="./assets/icons/instagram.svg" alt="Instagram" title="Instagram" width="44" height="44" /></a>
   &nbsp;
-  <a href="mailto:rifqijubelas@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Email" width="42" height="42" />
-  </a>
-</div>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rifqijubelas@gmail.com"><img src="./assets/icons/gmail.svg" alt="Gmail" title="Gmail" width="44" height="44" /></a>
+</p>
 
 <br />
 
 <h3 align="center">⌘ Stack</h3>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,html,css,go,laravel,php&theme=dark" alt="Web and Backend Tech Stack" />
+<p align="center">
+  <img src="./assets/icons/nextjs.svg" alt="Next.js" title="Next.js" width="44" height="44" />
+  <img src="./assets/icons/react.svg" alt="React" title="React" width="44" height="44" />
+  <img src="./assets/icons/typescript.svg" alt="TypeScript" title="TypeScript" width="44" height="44" />
+  <img src="./assets/icons/javascript.svg" alt="JavaScript" title="JavaScript" width="44" height="44" />
+  <img src="./assets/icons/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" width="44" height="44" />
+  <img src="./assets/icons/html5.svg" alt="HTML5" title="HTML5" width="44" height="44" />
+  <img src="./assets/icons/css3.svg" alt="CSS3" title="CSS3" width="44" height="44" />
+  <img src="./assets/icons/go.svg" alt="Go" title="Go" width="44" height="44" />
+  <img src="./assets/icons/laravel.svg" alt="Laravel" title="Laravel" width="44" height="44" />
+  <img src="./assets/icons/php.svg" alt="PHP" title="PHP" width="44" height="44" />
   <br />
-  <img src="https://skillicons.dev/icons?i=dotnet,cs,kotlin,androidstudio,mysql,sqlite,git,github,linux,vscode&theme=dark" alt="Mobile, Database, and Tooling Tech Stack" />
-</div>
+  <img src="./assets/icons/dotnet.svg" alt=".NET" title=".NET" width="44" height="44" />
+  <img src="./assets/icons/csharp.svg" alt="C#" title="C#" width="44" height="44" />
+  <img src="./assets/icons/kotlin.svg" alt="Kotlin" title="Kotlin" width="44" height="44" />
+  <img src="./assets/icons/android.svg" alt="Android" title="Android" width="44" height="44" />
+  <img src="./assets/icons/mysql.svg" alt="MySQL" title="MySQL" width="44" height="44" />
+  <img src="./assets/icons/sqlite.svg" alt="SQLite" title="SQLite" width="44" height="44" />
+  <img src="./assets/icons/git.svg" alt="Git" title="Git" width="44" height="44" />
+  <img src="./assets/icons/github.svg" alt="GitHub" title="GitHub" width="44" height="44" />
+  <img src="./assets/icons/linux.svg" alt="Linux" title="Linux" width="44" height="44" />
+  <img src="./assets/icons/vscode.svg" alt="VS Code" title="VS Code" width="44" height="44" />
+</p>
 
 <br />
 

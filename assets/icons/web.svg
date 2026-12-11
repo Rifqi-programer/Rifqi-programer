@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" role="img" aria-label="Portfolio">
+  <rect x="0.5" y="0.5" width="47" height="47" rx="10" fill="#161B22" stroke="#30363D"/>
+  <g transform="translate(12, 12)" stroke="#E6EDF3" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="10"/>
+    <ellipse cx="12" cy="12" rx="4.2" ry="10"/>
+    <line x1="2" y1="12" x2="22" y2="12"/>
+    <path d="M4.2 7.2C6.5 8.5 9.2 9.2 12 9.2C14.8 9.2 17.5 8.5 19.8 7.2"/>
+    <path d="M4.2 16.8C6.5 15.5 9.2 14.8 12 14.8C14.8 14.8 17.5 15.5 19.8 16.8"/>
+  </g>
+</svg>
