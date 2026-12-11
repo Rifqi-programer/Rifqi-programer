@@ -13,15 +13,15 @@
 
 <h3 align="center">◈ About</h3>
 
-<img align="right" src="./assets/about-illustration.jpg" alt="Developer Illustration" width="210" hspace="20" vspace="4" />
+<p align="center">
+  <img src="./assets/about-illustration.jpg" alt="Developer Illustration" width="160" />
+</p>
 
 I'm **Rifqi Aditya Febrian**, a 12th-grade Software Engineering (RPL) student at **SMKN 17 Jakarta** and a Software Engineering Intern at **PT. Yapindo Jaya Abadi**.
 
 I build end-to-end software across the stack, from responsive web interfaces and RESTful APIs to native Android apps. Recent projects I have shipped include **LaporRT v2** (Next.js 16 and Go), **Sonara** (Kotlin and Jetpack Compose), and **DesaKita** (Laravel and MySQL).
 
 Right now, I am focused on strengthening my backend fundamentals, writing clean API contracts, and crafting fast user interfaces without unnecessary bloat.
-
-<br clear="right" />
 
 <br />
 
