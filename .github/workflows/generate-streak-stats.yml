@@ -23,7 +23,7 @@ jobs:
       - name: Generate streak stats SVG
         uses: DenverCoder1/github-readme-streak-stats@main
         with:
-          options: user=Rifqi-programer&hide_border=true&background=00000000&ring=22D3EE&fire=38BDF8&currStreakLabel=E6F7FF&sideLabels=94A3B8&currStreakNum=E6F7FF&sideNums=E6F7FF&dates=64748B
+          options: user=Rifqi-programer&theme=dark&hide_border=true&background=0D1117&stroke=21262D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=8B949E&sideLabels=8B949E&dates=6E7681
           path: assets/github-streak.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 

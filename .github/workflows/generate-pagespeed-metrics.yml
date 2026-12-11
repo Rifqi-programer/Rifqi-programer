@@ -19,5 +19,5 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           base: ""
           plugin_pagespeed: yes
-          plugin_pagespeed_url: https://rifqi-rpl-student-portfolio.wuaze.com
+          plugin_pagespeed_url: https://rifqi-dev.vercel.app/
           plugin_pagespeed_token: ${{ secrets.PAGESPEED_TOKEN }}

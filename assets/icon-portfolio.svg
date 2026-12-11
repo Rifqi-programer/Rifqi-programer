@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="42" height="42" viewBox="0 0 256 256" fill="none" role="img" aria-labelledby="portfolio-icon-title">
+  <title id="portfolio-icon-title">Portfolio</title>
+  <rect width="256" height="256" rx="60" fill="#242938"/>
+  <g stroke="#F4F2ED" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="128" cy="128" r="64"/>
+    <ellipse cx="128" cy="128" rx="28" ry="64"/>
+    <line x1="64" y1="128" x2="192" y2="128"/>
+    <path d="M74 96C90 104 108 108 128 108C148 108 166 104 182 96"/>
+    <path d="M74 160C90 152 108 148 128 148C148 148 166 152 182 160"/>
+  </g>
+</svg>
