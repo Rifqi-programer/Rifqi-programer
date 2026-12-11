@@ -1,6 +1,8 @@
 name: Generate PageSpeed Metrics
 
 on:
+  schedule:
+    - cron: '0 0 * * 0'
   workflow_dispatch:
 
 permissions:
@@ -12,12 +14,32 @@ jobs:
     timeout-minutes: 20
 
     steps:
-      - name: Generate PageSpeed metrics
-        uses: lowlighter/metrics@latest
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
-          filename: metrics.plugin.pagespeed.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          base: ""
-          plugin_pagespeed: yes
-          plugin_pagespeed_url: https://rifqi-dev.vercel.app/
-          plugin_pagespeed_token: ${{ secrets.PAGESPEED_TOKEN }}
+          node-version: '20'
+
+      - name: Run Lighthouse audit
+        run: |
+          npx --yes lighthouse https://rifqi-dev.vercel.app/ \
+            --quiet \
+            --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" \
+            --only-categories=performance,accessibility,best-practices,seo \
+            --output=json \
+            --output-path=./lighthouse-report.json
+
+      - name: Render Lighthouse metrics SVG
+        run: node scripts/render-lighthouse.mjs
+
+      - name: Commit updated metrics
+        run: |
+          if [ -n "$(git status --porcelain metrics.plugin.pagespeed.svg scripts/render-lighthouse.mjs)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add metrics.plugin.pagespeed.svg scripts/render-lighthouse.mjs
+            git commit -m "Update Lighthouse PageSpeed metrics"
+            git push origin HEAD:main
+          fi
