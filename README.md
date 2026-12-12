@@ -30,11 +30,11 @@ Right now, I am focused on strengthening my backend fundamentals, writing clean 
 <p align="center">
   <a href="https://rifqi-dev.vercel.app/"><img src="./assets/icons/web.svg" alt="Portfolio" title="Portfolio" width="46" height="46" /></a>
   &nbsp;
-  <a href="https://github.com/Rifqi-programer"><img src="./assets/icons/github.svg" alt="GitHub" title="GitHub" width="46" height="46" /></a>
+  <a href="https://github.com/rifqii-dev"><img src="./assets/icons/github.svg" alt="GitHub" title="GitHub" width="46" height="46" /></a>
   &nbsp;
   <a href="https://instagram.com/im.rifqii"><img src="./assets/icons/instagram.svg" alt="Instagram" title="Instagram" width="46" height="46" /></a>
   &nbsp;
-  <a href="https://rifqi-programer.github.io/Rifqi-programer/mail.html"><img src="./assets/icons/gmail.svg" alt="Email" title="Email" width="46" height="46" /></a>
+  <a href="https://rifqii-dev.github.io/rifqii-dev/mail.html"><img src="./assets/icons/gmail.svg" alt="Email" title="Email" width="46" height="46" /></a>
 </p>
 
 <br />
@@ -70,7 +70,7 @@ Right now, I am focused on strengthening my backend fundamentals, writing clean 
 <h3 align="center">▣ Telemetry</h3>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Rifqi-programer&theme=dark&hide_border=true&background=0D1117&stroke=21262D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=8B949E&sideLabels=8B949E&dates=6E7681" alt="GitHub Streak Stats for Rifqi-programer" />
+  <img src="https://streak-stats.demolab.com?user=rifqii-dev&theme=dark&hide_border=true&background=0D1117&stroke=21262D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=8B949E&sideLabels=8B949E&dates=6E7681" alt="GitHub Streak Stats for Rifqi-programer" />
 </div>
 
 <br />
@@ -79,9 +79,9 @@ Right now, I am focused on strengthening my backend fundamentals, writing clean 
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rifqi-programer/Rifqi-programer/output/galaga-contribution-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rifqi-programer/Rifqi-programer/output/galaga-contribution-graph.svg" />
-    <img src="https://raw.githubusercontent.com/Rifqi-programer/Rifqi-programer/output/galaga-contribution-graph-dark.svg" alt="Galaga Contribution Graph for Rifqi-programer" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rifqii-dev/rifqii-dev/output/galaga-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rifqii-dev/rifqii-dev/output/galaga-contribution-graph.svg" />
+    <img src="https://raw.githubusercontent.com/rifqii-dev/rifqii-dev/output/galaga-contribution-graph-dark.svg" alt="Galaga Contribution Graph for Rifqi-programer" width="100%" />
   </picture>
 </div>
 
